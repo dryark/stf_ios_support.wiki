@@ -1,1 +1,1 @@
-Welcome to the stf_ios_support wiki!
+![](http://dryark.com/coordinator.png)
