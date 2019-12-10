@@ -57,6 +57,14 @@ This process is a bit different from how the original OpenSTF provider works. Th
 
 The process has been changed for IOS to enable the coordinator to have full control over all the running processes. Currently the NodeJS STF device unit and provider code have been repurposed to work with IOS, but it would make sense over time to migrate all the functionality into Golang, so that there is not a mixture of languages providing IOS support.
 
+What the device_ios_unit does in general is the following:
+1. Registers the IOS device against the STF Server
+2. Listens for commands from STF Server
+3. When commands are received ( such as a click command ) they are generally translated into calls to WebDriverAgent. The calls are made and the results returned to STF Server.
+4. In some cases commands are turned into runs of LibIMobileDevice CLI programs instead of WDA calls.
+
+Essentially, the device_ios_unit translates generic STF instructions to IOS instructions
+
 ### wda_proxy
 
 A WDA proxy is used to expose the WebDriverPort onto multiple interfaces instead of just localhost, so that the WDA can be communicate with by the STF server. The WDA proxy has been modified to support running multiple devices / WDAs simultaneously on a single provider machine.
