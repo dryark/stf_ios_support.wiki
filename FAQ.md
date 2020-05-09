@@ -12,7 +12,7 @@
 
 * Q: Clicking is really slow.
 
-  A: This is because Apple doesn't provide any reasonably effective method for simulating clicks that is documented. Basically Apple doesn't care about their customers as best I can tell. This is being investigated anyway and there will be a solution within a month or two.
+  A: This is because Apple doesn't provide any reasonably effective method for simulating clicks that is documented. This is being investigated anyway and there will be a solution within a month or two.
 
 * Q: Do I need a machine running MacOS to use this?
 
