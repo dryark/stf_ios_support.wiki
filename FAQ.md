@@ -1,3 +1,7 @@
+* Q: What happened to the App build process in the Makefile?
+
+  A: It was removed because the only point of having an App was to get around control restrictions for using AVFoundation to get video from IOS devices. The code no longer uses AVFoundation to do that, so that problem is now gone.
+
 * Q: Why can't I use/provide multiple IOS devices simultaneously from a MacOS machine?
   
   A: This is a technical limitation within the video streaming mechanism. It is being investigated. 
