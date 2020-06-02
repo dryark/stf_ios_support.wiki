@@ -8,7 +8,7 @@
 
 * Q: Can I use this without a paid Apple developer account?
   
-  A: No
+  A: I don't know the procedure for doing this currently. It should be possible as one can use Xcode to deploy development IOS apps to a device without a paid account. If you figure out how to do this please share how to do so with WDA ( WebDriverAgent ).
 
 * Q: When I try to click on system dialog boxes, it seems to always select "Cancel" or just close the box.
 
@@ -20,4 +20,4 @@
 
 * Q: Do I need a machine running MacOS to use this?
 
-  A: Right now, yes. In the future, once additional research and reverse engineering is done, no.
+  A: Right now, yes. In the future, once additional research and work is done, no.
