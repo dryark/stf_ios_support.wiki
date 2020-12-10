@@ -1,7 +1,19 @@
 ## Related Projects
 * [MrX STF Device IOS Unit](https://github.com/mrx1203/stf/tree/master/lib/units/ios-device)
 * [Facebook IDB ( IOS ADB equiv )](https://github.com/facebook/idb)
-* [Derek Selander mobdevim ( improved native libimobiledevice )](https://github.com/DerekSelander/mobdevim)
+
+## CLI Tools to control iOS devices
+
+### via Apple Private APIs
+* [Mário Freitas mobiledevice](https://github.com/imkira/mobiledevice/)
+  * Can start a network proxy
+* [ios-deploy](https://github.com/ios-control/ios-deploy)
+  * Can upload/download app Documents files
+* [Samantha Demi IOS Console](https://github.com/samdmarshall/SDMMobileDevice)
+* [Derek Selander mobdevim](https://github.com/DerekSelander/mobdevim)
+
+### via reverse engineered USB protocol
+* libimobiledevice
 
 ## IOS Video related links
 * [Linux USB Video Mirroring](https://github.com/danielpaulus/quicktime_video_hack)
